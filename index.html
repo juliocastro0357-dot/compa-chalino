@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Compa Chalino | El de la Vieja Escuela — Sitio Oficial</title>
+  <meta name="description" content="Sitio oficial de Compa Chalino - El de la Vieja Escuela. Música, videos, tienda con Shopify y contrataciones." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['Cinzel', 'serif'],
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+          colors: {
+            caoba: '#0b0706',
+            caobaCard: '#150f0d',
+            crema: '#faf6ee',
+            oro: '#d4af37',
+            oroClaro: '#f3e5ab',
+            ladrillo: '#991b1b',
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body {
+      background-color: #0b0706;
+      color: #faf6ee;
+      overflow-x: hidden;
+    }
+    .placa-logo {
+      background: linear-gradient(165deg, #fffdf9 0%, #f5efe2 100%);
+      border: 2px solid #d4af37;
+      box-shadow: 0 22px 55px rgba(0, 0, 0, 0.75), 0 0 0 6px rgba(212, 175, 55, 0.14);
+    }
+    .borde-oro {
+      border: 1px solid rgba(212, 175, 55, 0.35);
+    }
+    .btn-ladrillo {
+      background: linear-gradient(135deg, #b91c1c 0%, #7f1d1d 100%);
+      box-shadow: 0 8px 24px rgba(153, 27, 27, 0.35);
+    }
+    .btn-oro {
+      background: linear-gradient(135deg, #f3e5ab 0%, #d4af37 60%, #a17c1a 100%);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-oro selection:text-black">
+
+  <!-- HEADER -->
+  <header class="sticky top-0 z-50 bg-caoba/95 backdrop-blur border-b borde-oro">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <a href="#inicio" class="flex items-center gap-3">
+        <div class="bg-crema px-3 py-1.5 rounded-lg border border-oro shadow">
+          <img src="assets/img/logo-compa-chalino.png" alt="Compa Chalino" class="h-10 sm:h-11 w-auto object-contain" />
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-8 text-xs font-extrabold uppercase tracking-[0.2em]">
+        <a href="#musica" class="text-crema/85 hover:text-oro transition">Música</a>
+        <a href="#videos" class="text-crema/85 hover:text-oro transition">Videos</a>
+        <a href="#tienda" class="text-crema/85 hover:text-oro transition">Tienda Shopify</a>
+        <a href="#contrataciones" class="text-crema/85 hover:text-oro transition">Contrataciones</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <a href="#tienda" class="btn-oro text-black font-extrabold text-xs px-4 sm:px-5 py-2.5 rounded-full uppercase tracking-wider hover:brightness-105 transition">
+          <i class="fa-brands fa-shopify mr-1"></i> Tienda
+        </a>
+        <button id="mobileMenuBtn" type="button" class="md:hidden text-crema p-2 text-xl">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobileMenu" class="hidden md:hidden bg-caobaCard border-b borde-oro px-6 py-4 space-y-3 text-xs font-extrabold uppercase tracking-wider">
+      <a href="#musica" class="block py-1 hover:text-oro">Música</a>
+      <a href="#videos" class="block py-1 hover:text-oro">Videos</a>
+      <a href="#tienda" class="block py-1 hover:text-oro">Tienda Shopify</a>
+      <a href="#contrataciones" class="block py-1 hover:text-oro">Contrataciones</a>
+    </div>
+  </header>
+
+  <!-- HERO CON LOGOTIPO EN PLACA DESTACADA -->
+  <section id="inicio" class="py-16 sm:py-24 border-b borde-oro bg-gradient-to-b from-[#1a100c] via-caoba to-caoba">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <span class="inline-block px-4 py-1.5 rounded-full bg-crema/10 borde-oro text-oroClaro text-[11px] sm:text-xs font-extrabold uppercase tracking-[0.22em] mb-8">
+        Sitio Oficial • El de la Vieja Escuela
+      </span>
+
+      <!-- Placa principal donde resalta el logo -->
+      <div class="max-w-lg sm:max-w-xl mx-auto placa-logo rounded-3xl p-7 sm:p-10 mb-9">
+        <img src="assets/img/logo-compa-chalino.png" alt="Compa Chalino - El de la Vieja Escuela" class="w-full max-h-72 sm:max-h-80 object-contain mx-auto" />
+      </div>
+
+      <p class="text-crema/85 text-base sm:text-xl max-w-2xl mx-auto mb-10 leading-relaxed">
+        El sabor auténtico de los corridos y la música norteña clásica, con música, videos, mercancía oficial en <strong class="text-oroClaro">Shopify</strong> y contacto directo.
+      </p>
+
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+        <a href="#musica" class="w-full sm:w-auto px-8 py-4 rounded-full btn-ladrillo text-white font-extrabold text-xs sm:text-sm uppercase tracking-wider hover:brightness-110 transition flex items-center justify-center gap-2">
+          <i class="fa-solid fa-play"></i> Escuchar Música
+        </a>
+        <a href="#tienda" class="w-full sm:w-auto px-8 py-4 rounded-full btn-oro text-black font-extrabold text-xs sm:text-sm uppercase tracking-wider hover:brightness-105 transition flex items-center justify-center gap-2">
+          <i class="fa-brands fa-shopify text-lg"></i> Comprar en Tienda
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- MÚSICA -->
+  <section id="musica" class="py-20 bg-caobaCard border-b borde-oro">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="mb-10">
+        <span class="text-xs font-extrabold uppercase tracking-[0.22em] text-oro">Repertorio</span>
+        <h2 class="font-display text-3xl sm:text-5xl font-black uppercase text-crema mt-1">Música Oficial</h2>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <div class="lg:col-span-7 space-y-3" id="trackList">
+          <div data-title="Corridos de la Vieja Escuela" data-sub="Compa Chalino • Tema Principal" class="track-item cursor-pointer bg-caoba border-2 border-oro rounded-2xl p-4 flex items-center justify-between transition">
+            <div class="flex items-center gap-4">
+              <span class="w-11 h-11 rounded-xl btn-oro text-black font-black flex items-center justify-center">01</span>
+              <div>
+                <h3 class="font-bold text-crema text-base sm:text-lg">Corridos de la Vieja Escuela</h3>
+                <p class="text-xs text-oroClaro">Grabación Oficial</p>
+              </div>
+            </div>
+            <span class="track-badge px-4 py-2 rounded-full btn-oro text-black text-xs font-extrabold uppercase">Activo</span>
+          </div>
+
+          <div data-title="A La Antigua Usanza" data-sub="Compa Chalino • Sesión Acústica" class="track-item cursor-pointer bg-caoba borde-oro hover:border-oroClaro rounded-2xl p-4 flex items-center justify-between transition">
+            <div class="flex items-center gap-4">
+              <span class="w-11 h-11 rounded-xl bg-white/10 text-oroClaro font-black flex items-center justify-center">02</span>
+              <div>
+                <h3 class="font-bold text-crema text-base sm:text-lg">A La Antigua Usanza</h3>
+                <p class="text-xs text-crema/60">Norteño Clásico</p>
+              </div>
+            </div>
+            <span class="track-badge px-4 py-2 rounded-full bg-white/10 text-xs font-bold uppercase">Escuchar</span>
+          </div>
+
+          <div data-title="Palabra de Hombre" data-sub="Compa Chalino • Corrido" class="track-item cursor-pointer bg-caoba borde-oro hover:border-oroClaro rounded-2xl p-4 flex items-center justify-between transition">
+            <div class="flex items-center gap-4">
+              <span class="w-11 h-11 rounded-xl bg-white/10 text-oroClaro font-black flex items-center justify-center">03</span>
+              <div>
+                <h3 class="font-bold text-crema text-base sm:text-lg">Palabra de Hombre</h3>
+                <p class="text-xs text-crema/60">Sencillo Oficial</p>
+              </div>
+            </div>
+            <span class="track-badge px-4 py-2 rounded-full bg-white/10 text-xs font-bold uppercase">Escuchar</span>
+          </div>
+
+          <div data-title="Bohemia de Cantina" data-sub="Compa Chalino • En Vivo" class="track-item cursor-pointer bg-caoba borde-oro hover:border-oroClaro rounded-2xl p-4 flex items-center justify-between transition">
+            <div class="flex items-center gap-4">
+              <span class="w-11 h-11 rounded-xl bg-white/10 text-oroClaro font-black flex items-center justify-center">04</span>
+              <div>
+                <h3 class="font-bold text-crema text-base sm:text-lg">Bohemia de Cantina</h3>
+                <p class="text-xs text-crema/60">Show en Vivo</p>
+              </div>
+            </div>
+            <span class="track-badge px-4 py-2 rounded-full bg-white/10 text-xs font-bold uppercase">Escuchar</span>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 bg-caoba borde-oro rounded-3xl p-6 sm:p-8 shadow-2xl">
+          <span class="text-xs font-extrabold uppercase tracking-widest text-oro">Reproductor</span>
+          <h3 id="playerTitle" class="font-display text-2xl font-bold text-crema mt-1">Corridos de la Vieja Escuela</h3>
+          <p id="playerSubtitle" class="text-xs text-crema/65 mb-5">Compa Chalino • Tema Principal</p>
+
+          <div class="placa-logo rounded-2xl p-6 text-center mb-5">
+            <img src="assets/img/logo-compa-chalino.png" alt="Compa Chalino" class="h-24 w-auto mx-auto object-contain mb-4" />
+            <button id="demoPlayBtn" type="button" class="btn-ladrillo text-white px-5 py-2.5 rounded-full text-xs font-extrabold uppercase tracking-wider inline-flex items-center gap-2">
+              <i class="fa-solid fa-play" id="demoPlayIcon"></i>
+              <span id="demoPlayText">Vista Previa</span>
+            </button>
+          </div>
+
+          <div class="w-full bg-white/10 h-2 rounded-full overflow-hidden">
+            <div id="progressBar" class="btn-oro h-full w-1/3 transition-all duration-500"></div>
+          </div>
+          <div class="flex justify-between text-[11px] text-crema/65 mt-2 font-semibold">
+            <span id="currentTime">01:10</span>
+            <span>03:38</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIDEOS -->
+  <section id="videos" class="py-20 bg-caoba border-b borde-oro">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="mb-10">
+        <span class="text-xs font-extrabold uppercase tracking-[0.22em] text-oro">Audiovisual</span>
+        <h2 class="font-display text-3xl sm:text-5xl font-black uppercase text-crema mt-1">Videos Oficiales</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="bg-caobaCard borde-oro rounded-2xl overflow-hidden flex flex-col justify-between">
+          <div>
+            <div class="aspect-video bg-crema p-6 flex flex-col items-center justify-center border-b borde-oro">
+              <img src="assets/img/logo-compa-chalino.png" alt="Video 1" class="h-20 w-auto object-contain mb-2" />
+              <span class="text-[11px] font-extrabold uppercase tracking-wider text-ladrillo"><i class="fa-brands fa-youtube mr-1"></i> Video Oficial</span>
+            </div>
+            <div class="p-5">
+              <h3 class="font-bold text-lg text-crema">El de la Vieja Escuela</h3>
+              <p class="text-xs text-crema/65 mt-1">Listo para enlazar tu video de YouTube.</p>
+            </div>
+          </div>
+          <div class="px-5 pb-5">
+            <a href="#contrataciones" class="text-xs font-extrabold uppercase tracking-wider text-oroClaro hover:underline">Solicitar enlace →</a>
+          </div>
+        </div>
+
+        <div class="bg-caobaCard borde-oro rounded-2xl overflow-hidden flex flex-col justify-between">
+          <div>
+            <div class="aspect-video bg-crema p-6 flex flex-col items-center justify-center border-b borde-oro">
+              <img src="assets/img/logo-compa-chalino.png" alt="Video 2" class="h-20 w-auto object-contain mb-2" />
+              <span class="text-[11px] font-extrabold uppercase tracking-wider text-ladrillo"><i class="fa-solid fa-video mr-1"></i> En Vivo</span>
+            </div>
+            <div class="p-5">
+              <h3 class="font-bold text-lg text-crema">Sesión en Vivo</h3>
+              <p class="text-xs text-crema/65 mt-1">Presentación en vivo con músicos.</p>
+            </div>
+          </div>
+          <div class="px-5 pb-5">
+            <a href="#contrataciones" class="text-xs font-extrabold uppercase tracking-wider text-oroClaro hover:underline">Solicitar enlace →</a>
+          </div>
+        </div>
+
+        <div class="bg-caobaCard borde-oro rounded-2xl overflow-hidden flex flex-col justify-between">
+          <div>
+            <div class="aspect-video bg-crema p-6 flex flex-col items-center justify-center border-b borde-oro">
+              <img src="assets/img/logo-compa-chalino.png" alt="Video 3" class="h-20 w-auto object-contain mb-2" />
+              <span class="text-[11px] font-extrabold uppercase tracking-wider text-ladrillo"><i class="fa-solid fa-film mr-1"></i> Especial</span>
+            </div>
+            <div class="p-5">
+              <h3 class="font-bold text-lg text-crema">Corridos de Colección</h3>
+              <p class="text-xs text-crema/65 mt-1">Compilación de temas clásicos.</p>
+            </div>
+          </div>
+          <div class="px-5 pb-5">
+            <a href="#contrataciones" class="text-xs font-extrabold uppercase tracking-wider text-oroClaro hover:underline">Solicitar enlace →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIENDA VIRTUAL CON BOTÓN SHOPIFY -->
+  <section id="tienda" class="py-20 bg-caobaCard border-b borde-oro">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4">
+        <div>
+          <span class="text-xs font-extrabold uppercase tracking-[0.22em] text-oro">Mercancía Oficial</span>
+          <h2 class="font-display text-3xl sm:text-5xl font-black uppercase text-crema mt-1">Tienda Shopify</h2>
+        </div>
+        <a href="https://compa-chalino.myshopify.com" target="_blank" rel="noopener noreferrer" class="btn-oro text-black font-extrabold text-xs px-6 py-3.5 rounded-full uppercase tracking-wider inline-flex items-center gap-2 self-start md:self-auto">
+          <i class="fa-brands fa-shopify text-lg"></i> Ir a Tienda Completa
+        </a>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="bg-caoba borde-oro rounded-3xl p-6 flex flex-col justify-between">
+          <div>
+            <div class="placa-logo rounded-2xl p-6 mb-5 flex items-center justify-center aspect-square">
+              <img src="assets/img/logo-compa-chalino.png" alt="Playera Compa Chalino" class="max-h-40 w-auto object-contain" />
+            </div>
+            <h3 class="font-bold text-xl text-crema">Playera Vieja Escuela</h3>
+            <p class="text-xs text-crema/65 mt-1">Algodón suave con emblema frontal.</p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-white/10">
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-lg font-black text-oroClaro">$450 MXN</span>
+              <span class="text-xs text-crema/60">Tallas CH–EG</span>
+            </div>
+            <a href="https://compa-chalino.myshopify.com/products/playera-vieja-escuela" target="_blank" rel="noopener noreferrer" class="btn-oro text-black w-full py-3.5 rounded-xl text-xs font-extrabold uppercase tracking-wider flex items-center justify-center gap-2">
+              <i class="fa-brands fa-shopify text-lg"></i> Comprar en Shopify
+            </a>
+          </div>
+        </div>
+
+        <div class="bg-caoba borde-oro rounded-3xl p-6 flex flex-col justify-between">
+          <div>
+            <div class="placa-logo rounded-2xl p-6 mb-5 flex items-center justify-center aspect-square">
+              <img src="assets/img/logo-compa-chalino.png" alt="Gorra Compa Chalino" class="max-h-40 w-auto object-contain" />
+            </div>
+            <h3 class="font-bold text-xl text-crema">Gorra Edición Clásica</h3>
+            <p class="text-xs text-crema/65 mt-1">Bordado de alta calidad y ajuste cómodo.</p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-white/10">
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-lg font-black text-oroClaro">$550 MXN</span>
+              <span class="text-xs text-crema/60">Unitalla</span>
+            </div>
+            <a href="https://compa-chalino.myshopify.com/products/gorra-edicion-clasica" target="_blank" rel="noopener noreferrer" class="btn-oro text-black w-full py-3.5 rounded-xl text-xs font-extrabold uppercase tracking-wider flex items-center justify-center gap-2">
+              <i class="fa-brands fa-shopify text-lg"></i> Comprar en Shopify
+            </a>
+          </div>
+        </div>
+
+        <div class="bg-caoba borde-oro rounded-3xl p-6 flex flex-col justify-between">
+          <div>
+            <div class="placa-logo rounded-2xl p-6 mb-5 flex items-center justify-center aspect-square">
+              <img src="assets/img/logo-compa-chalino.png" alt="Sudadera Compa Chalino" class="max-h-40 w-auto object-contain" />
+            </div>
+            <h3 class="font-bold text-xl text-crema">Sudadera El de la Vieja Escuela</h3>
+            <p class="text-xs text-crema/65 mt-1">Diseño clásico ideal para show y diario.</p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-white/10">
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-lg font-black text-oroClaro">$780 MXN</span>
+              <span class="text-xs text-crema/60">Tallas CH–EG</span>
+            </div>
+            <a href="https://compa-chalino.myshopify.com/products/sudadera-vieja-escuela" target="_blank" rel="noopener noreferrer" class="btn-oro text-black w-full py-3.5 rounded-xl text-xs font-extrabold uppercase tracking-wider flex items-center justify-center gap-2">
+              <i class="fa-brands fa-shopify text-lg"></i> Comprar en Shopify
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTRATACIONES -->
+  <section id="contrataciones" class="py-20 bg-caoba">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="bg-caobaCard borde-oro rounded-3xl p-8 sm:p-12 shadow-2xl">
+        <div class="text-center mb-8">
+          <span class="text-xs font-extrabold uppercase tracking-[0.22em] text-oro">Contacto Directo</span>
+          <h2 class="font-display text-3xl sm:text-4xl font-black uppercase text-crema mt-1">Contrataciones</h2>
+          <p class="text-xs sm:text-sm text-crema/70 mt-2">
+            Envía los detalles de tu evento para solicitar disponibilidad y cotización.
+          </p>
+        </div>
+
+        <form id="bookingForm" class="space-y-4">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs font-bold uppercase tracking-wider text-crema/80 mb-2">Nombre / Empresa</label>
+              <input type="text" id="clienteNombre" required placeholder="Ej. Carlos Mendoza" class="w-full bg-caoba borde-oro rounded-xl px-4 py-3 text-sm text-crema focus:outline-none focus:border-oroClaro" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold uppercase tracking-wider text-crema/80 mb-2">Ciudad y Estado</label>
+              <input type="text" id="clienteCiudad" required placeholder="Ej. Mexicali, B.C." class="w-full bg-caoba borde-oro rounded-xl px-4 py-3 text-sm text-crema focus:outline-none focus:border-oroClaro" />
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs font-bold uppercase tracking-wider text-crema/80 mb-2">Fecha Tentativa</label>
+              <input type="date" id="clienteFecha" required class="w-full bg-caoba borde-oro rounded-xl px-4 py-3 text-sm text-crema focus:outline-none focus:border-oroClaro" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold uppercase tracking-wider text-crema/80 mb-2">Tipo de Evento</label>
+              <select id="clienteTipo" class="w-full bg-caoba borde-oro rounded-xl px-4 py-3 text-sm text-crema focus:outline-none focus:border-oroClaro">
+                <option value="Evento Privado">Evento Privado</option>
+                <option value="Feria / Baile / Palenque">Feria / Baile / Palenque</option>
+                <option value="Centro Nocturno / Restaurante">Centro Nocturno / Restaurante</option>
+                <option value="Otro">Otro</option>
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-xs font-bold uppercase tracking-wider text-crema/80 mb-2">Detalles</label>
+            <textarea id="clienteMensaje" rows="3" placeholder="Lugar, horario o comentarios..." class="w-full bg-caoba borde-oro rounded-xl px-4 py-3 text-sm text-crema focus:outline-none focus:border-oroClaro"></textarea>
+          </div>
+
+          <button type="submit" class="w-full py-4 rounded-xl btn-ladrillo text-white font-extrabold text-xs sm:text-sm uppercase tracking-wider hover:brightness-110 transition flex items-center justify-center gap-2">
+            <i class="fa-brands fa-whatsapp text-xl"></i> Enviar Cotización por WhatsApp
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-caobaCard border-t borde-oro py-10 px-4">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="flex items-center gap-3">
+        <div class="bg-crema px-3 py-1 rounded">
+          <img src="assets/img/logo-compa-chalino.png" alt="Compa Chalino" class="h-8 w-auto" />
+        </div>
+        <span class="text-xs text-crema/60">© 2026 Compa Chalino — El de la Vieja Escuela.</span>
+      </div>
+      <div class="flex items-center gap-5 text-lg text-crema/80">
+        <a href="#tienda" class="hover:text-oro transition"><i class="fa-brands fa-shopify"></i></a>
+        <a href="#musica" class="hover:text-oro transition"><i class="fa-brands fa-spotify"></i></a>
+        <a href="#videos" class="hover:text-oro transition"><i class="fa-brands fa-youtube"></i></a>
+        <a href="#inicio" class="hover:text-oro transition"><i class="fa-brands fa-instagram"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    if (mobileMenuBtn && mobileMenu) {
+      mobileMenuBtn.addEventListener('click', function () {
+        mobileMenu.classList.toggle('hidden');
+      });
+    }
+
+    const trackItems = document.querySelectorAll('.track-item');
+    trackItems.forEach(function (item) {
+      item.addEventListener('click', function () {
+        document.getElementById('playerTitle').textContent = item.getAttribute('data-title');
+        document.getElementById('playerSubtitle').textContent = item.getAttribute('data-sub');
+        document.getElementById('progressBar').style.width = '20%';
+        document.getElementById('currentTime').textContent = '00:45';
+
+        trackItems.forEach(function (el) {
+          el.classList.remove('border-2', 'border-oro');
+          el.classList.add('borde-oro');
+          const badge = el.querySelector('.track-badge');
+          if (badge) {
+            badge.textContent = 'Escuchar';
+            badge.className = 'track-badge px-4 py-2 rounded-full bg-white/10 text-xs font-bold uppercase';
+          }
+        });
+
+        item.classList.remove('borde-oro');
+        item.classList.add('border-2', 'border-oro');
+        const activeBadge = item.querySelector('.track-badge');
+        if (activeBadge) {
+          activeBadge.textContent = 'Activo';
+          activeBadge.className = 'track-badge px-4 py-2 rounded-full btn-oro text-black text-xs font-extrabold uppercase';
+        }
+      });
+    });
+
+    let isPlaying = false;
+    const demoPlayBtn = document.getElementById('demoPlayBtn');
+    if (demoPlayBtn) {
+      demoPlayBtn.addEventListener('click', function () {
+        isPlaying = !isPlaying;
+        document.getElementById('demoPlayIcon').className = isPlaying ? 'fa-solid fa-pause' : 'fa-solid fa-play';
+        document.getElementById('demoPlayText').textContent = isPlaying ? 'Reproduciendo...' : 'Vista Previa';
+        document.getElementById('progressBar').style.width = isPlaying ? '75%' : '20%';
+      });
+    }
+
+    const bookingForm = document.getElementById('bookingForm');
+    if (bookingForm) {
+      bookingForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        const nombre = encodeURIComponent(document.getElementById('clienteNombre').value);
+        const ciudad = encodeURIComponent(document.getElementById('clienteCiudad').value);
+        const fecha = encodeURIComponent(document.getElementById('clienteFecha').value);
+        const tipo = encodeURIComponent(document.getElementById('clienteTipo').value);
+        const mensaje = encodeURIComponent(document.getElementById('clienteMensaje').value);
+        const texto = '%C2%A1Hola!%20Cotizaci%C3%B3n%20para%20Compa%20Chalino:%0A*Nombre:*%20' + nombre + '%0A*Ciudad:*%20' + ciudad + '%0A*Fecha:*%20' + fecha + '%0A*Evento:*%20' + tipo + '%0A*Detalles:*%20' + mensaje;
+        window.open('https://wa.me/526860000000?text=' + texto, '_blank');
+      });
+    }
+  </script>
+</body>
+</html>
